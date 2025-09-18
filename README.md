@@ -4,6 +4,8 @@
 
 Se quiser olhar o site, acesse pelo link: https://deboaacao.vercel.app/
 
+(O chatbot, pode demorar para responder pela primeira vez, recomendo aguardar ou recarregar a página.)
+
 Espero que goste
 
 **De Boa Ação** é um projeto web que conecta pessoas a pontos de doação e serviços sociais gratuitos em São Paulo, promovendo empatia, solidariedade e inclusão social. Nosso foco está nos Objetivos de Desenvolvimento Sustentável da ONU (ODS 1, 2 e 10)
