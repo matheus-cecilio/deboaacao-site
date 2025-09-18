@@ -35,7 +35,7 @@ As respostas são geradas dinamicamente, com base em um histórico de conversa e
 - JavaScript (Vanilla)
 - PYTHON (Flask)
 - OpenRouter API
-- CORS configurado para permitir chamadas apenas do domínio do frontend
+- CORS
 
 ##🔐 Segurança
 
